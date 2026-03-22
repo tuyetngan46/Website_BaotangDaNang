@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-18T14:50:30 GMT+07:00" name="Default Suite" finished-at="2026-03-18T14:55:21 GMT+07:00" duration-ms="291199">
+    <groups>
+    </groups>
+    <test started-at="2026-03-18T14:50:30 GMT+07:00" name="BaoTangDaNang" finished-at="2026-03-18T14:55:21 GMT+07:00" duration-ms="291199">
+      <class name="tests.TimKiem">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.TimKiem@64c87930]" started-at="2026-03-18T14:50:30 GMT+07:00" name="setup" finished-at="2026-03-18T14:50:41 GMT+07:00" duration-ms="11050" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testClickSearchResult()[pri:0, instance:tests.TimKiem@64c87930]" started-at="2026-03-18T14:50:41 GMT+07:00" name="testClickSearchResult" finished-at="2026-03-18T14:51:20 GMT+07:00" duration-ms="38942" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testClickSearchResult -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.TimKiem@64c87930]" started-at="2026-03-18T14:51:20 GMT+07:00" name="teardown" finished-at="2026-03-18T14:51:20 GMT+07:00" duration-ms="441" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.TimKiem@64c87930]" started-at="2026-03-18T14:51:20 GMT+07:00" name="setup" finished-at="2026-03-18T14:51:22 GMT+07:00" duration-ms="1323" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testScrollSearchResult()[pri:0, instance:tests.TimKiem@64c87930]" started-at="2026-03-18T14:51:22 GMT+07:00" name="testScrollSearchResult" finished-at="2026-03-18T14:53:04 GMT+07:00" duration-ms="102417" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testScrollSearchResult -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.TimKiem@64c87930]" started-at="2026-03-18T14:53:04 GMT+07:00" name="teardown" finished-at="2026-03-18T14:53:05 GMT+07:00" duration-ms="359" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.TimKiem@64c87930]" started-at="2026-03-18T14:53:05 GMT+07:00" name="setup" finished-at="2026-03-18T14:53:06 GMT+07:00" duration-ms="1939" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testSearchEmptyKeyword()[pri:0, instance:tests.TimKiem@64c87930]" started-at="2026-03-18T14:53:06 GMT+07:00" name="testSearchEmptyKeyword" finished-at="2026-03-18T14:53:43 GMT+07:00" duration-ms="36554" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchEmptyKeyword -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.TimKiem@64c87930]" started-at="2026-03-18T14:53:43 GMT+07:00" name="teardown" finished-at="2026-03-18T14:53:43 GMT+07:00" duration-ms="324" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.TimKiem@64c87930]" started-at="2026-03-18T14:53:43 GMT+07:00" name="setup" finished-at="2026-03-18T14:53:45 GMT+07:00" duration-ms="1444" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testSearchInvalid()[pri:0, instance:tests.TimKiem@64c87930]" started-at="2026-03-18T14:53:45 GMT+07:00" name="testSearchInvalid" finished-at="2026-03-18T14:54:43 GMT+07:00" duration-ms="57936" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchInvalid -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.TimKiem@64c87930]" started-at="2026-03-18T14:54:43 GMT+07:00" name="teardown" finished-at="2026-03-18T14:54:43 GMT+07:00" duration-ms="337" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.TimKiem@64c87930]" started-at="2026-03-18T14:54:43 GMT+07:00" name="setup" finished-at="2026-03-18T14:54:44 GMT+07:00" duration-ms="1393" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testSearchValid()[pri:0, instance:tests.TimKiem@64c87930]" started-at="2026-03-18T14:54:44 GMT+07:00" name="testSearchValid" finished-at="2026-03-18T14:55:21 GMT+07:00" duration-ms="36331" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchValid -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.TimKiem@64c87930]" started-at="2026-03-18T14:55:21 GMT+07:00" name="teardown" finished-at="2026-03-18T14:55:21 GMT+07:00" duration-ms="331" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- tests.TimKiem -->
+    </test> <!-- BaoTangDaNang -->
+  </suite> <!-- Default Suite -->
+</testng-results>
